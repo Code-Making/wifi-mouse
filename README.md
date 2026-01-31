@@ -106,6 +106,8 @@ go run main.go
 3. Open the app
 4. Auto-connect to PC
 
+<img width="370" height="802" alt="image" src="https://github.com/user-attachments/assets/bdf54c60-2149-4f44-9169-dc0ebb885aba" />
+
 ### Build Manually
 
 ```bash
