@@ -1,0 +1,13 @@
+# Flutter
+flutter-app/build/
+flutter-app/.dart_tool/
+flutter-app/.idea/
+flutter-app/.vscode/
+flutter-app/*.log
+
+# Go
+go-server/*.exe
+
+# OS
+.DS_Store
+Thumbs.db
